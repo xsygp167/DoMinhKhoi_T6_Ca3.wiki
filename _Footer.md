@@ -1,3 +1,3 @@
 # ## ### 
 
-mình tên là khôi. mình chào các bạn nhá ❤️❤️❤️❤️❤️
+mình tên là khôi( mình ở Hóc Môn). mình chào các bạn nhá ❤️❤️❤️❤️❤️
